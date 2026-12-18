@@ -1,0 +1,544 @@
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0" xmlns:media="http://www.rssboard.org/media-rss" version="2.0">
+  <channel>
+    <title><![CDATA[PanSci 泛科學 [UT]]]></title>
+    <link>https://www.youtube.com/channel/UCuHHKbwC0TWjeqxbqdO-N_g</link>
+    <image>
+      <url>https://yt3.googleusercontent.com/ZRtucCIobrD-fQpfv0Jerk2iw02uyQOt2bpDJwcYjyw1d7hoPjg7mB_Y-k6qLPPWBtjX84MT=s1024-b50-c-k-c0x0040F99B-no-rj</url>
+      <title>PanSci 泛科學 [UT]</title>
+      <link>https://www.youtube.com/channel/UCuHHKbwC0TWjeqxbqdO-N_g</link>
+    </image>
+    <language>en-us</language>
+    <atom:link href="https://www.youtube.com/feeds/videos.xml?channel_id=UCuHHKbwC0TWjeqxbqdO-N_g" rel="self" type="application/rss+xml"/>
+    <copyright><![CDATA[PanSci 泛科學 [UT]]]></copyright>
+    <itunes:author><![CDATA[PanSci 泛科學 [UT]]]></itunes:author>
+    <itunes:summary>
+      <![CDATA[
+      <a href="https://www.youtube.com/channel/UCuHHKbwC0TWjeqxbqdO-N_g" target="_blank">https://www.youtube.com/channel/UCuHHKbwC0TWjeqxbqdO-N_g</a>LINK<br />
+<br />
+<a href="https://www.youtube.com/feeds/videos.xml?channel_id=UCuHHKbwC0TWjeqxbqdO-N_g" target="_blank">https://www.youtube.com/feeds/videos.xml?channel_id=UCuHHKbwC0TWjeqxbqdO-N_g</a>
+      ]]>
+    </itunes:summary>
+    <description>
+      <![CDATA[
+      <a href="https://www.youtube.com/channel/UCuHHKbwC0TWjeqxbqdO-N_g" target="_blank">https://www.youtube.com/channel/UCuHHKbwC0TWjeqxbqdO-N_g</a>LINK<br />
+<br />
+<a href="https://www.youtube.com/feeds/videos.xml?channel_id=UCuHHKbwC0TWjeqxbqdO-N_g" target="_blank">https://www.youtube.com/feeds/videos.xml?channel_id=UCuHHKbwC0TWjeqxbqdO-N_g</a>
+      ]]>
+    </description>
+    <itunes:owner>
+      <itunes:name><![CDATA[PanSci 泛科學 [UT]]]></itunes:name>
+    </itunes:owner>
+    <itunes:image href="https://yt3.googleusercontent.com/ZRtucCIobrD-fQpfv0Jerk2iw02uyQOt2bpDJwcYjyw1d7hoPjg7mB_Y-k6qLPPWBtjX84MT=s1024-b50-c-k-c0x0040F99B-no-rj"/>
+<item>
+      <title><![CDATA[12.17]檔案變小，資訊為何不會受損？ ft.科絡達]]></title>
+      <itunes:title><![CDATA[12.17]檔案變小，資訊為何不會受損？ ft.科絡達]]></itunes:title>
+      <itunes:author><![CDATA[PanSci 泛科學]]></itunes:author>
+      <itunes:summary>
+        <![CDATA[https://www.youtube.com/watch?v=9bifrGnTG98
+※本集節目由科絡達委託，泛科學企劃執行※
+
+從火星探路者號的遠端維修，到不同品牌的機器人協同工作，這集從夏農的資訊理論出發，帶你認識科絡達（CAROTA）如何把車規等級的 OTA 空中更新與遠端診斷經驗，延伸到 AI 機器人，整合跨品牌派工與管理。
+#科絡達 #AI機器人 #OTA空中更新 #機器人協作 #AI機器人管理平台
+
+// 延伸閱讀 //
+獨自搞定電腦與通訊的理論基礎，卻罕為人知的天才——夏農
+https://pansci.asia/archives/191130
+夏農誕辰│科學史上的今天：4/30
+https://pansci.asia/archives/140465
+
+// 參考資料 //
+https://www.nasa.gov/wp-content/uploads/2024/01/mars-communications-disruption-and-delay.pdf
+https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html
+https://www.collectspace.com/news/news-100215b-the-martian-mars-pathfinder.html
+https://en.wikipedia.org/wiki/Mars_Pathfinder
+https://en.wikipedia.org/wiki/Letter_frequency
+https://en.wikipedia.org/wiki/Morse_code
+https://en.wikipedia.org/wiki/Huffman_coding
+https://en.wikipedia.org/wiki/LZ77_and_LZ78
+https://dspace.mit.edu/handle/1721.1/11173
+https://people.math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf
+https://www.princeton.edu/~wbialek/rome/refs/shannon_51.pdf
+https://kimbochen.github.io/blog/2021/11/09/tesla-ai-day-vision.html
+https://blocksandfiles.com/2020/02/03/autonomous-vehicle-data-storage-is-a-game-of-guesses
+https://www.chromium.org/developers/design-documents/software-updates-courgette
+https://en.wikipedia.org/wiki/Shannon%E2%80%93Hartley_theorem
+https://arxiv.org/pdf/cs/0611112
+https://descanso.jpl.nasa.gov/DPSummary/Descanso4--Voyager_new.pdf
+https://www.qrcode.com/en/about/error_correction.html
+https://www.etsi.org/deliver/etsi_ts/138200_138299/138212/15.05.00_60/ts_138212v150500p.pdf
+https://arxiv.org/abs/2303.14614
+https://www.cs.unc.edu/~anderson/teach/comp790/papers/mars_pathfinder_long_version.html
+https://jacobfilipp.com/DrDobbs/articles/DDJ/1999/9911/9911a/9911a.htm
+https://rsync.samba.org/tech_report/
+https://uptane.org/learn-more/about
+https://en.wikipedia.org/wiki/Robot_as_a_service
+
+// 製作團隊 //
+主持：泛科知識 #鄭國威知識長
+企劃、腳本：謝富丞
+
+想和我們有更多互動嗎？加入會員 ► https://lihi1.com/BWeoe]]>
+      </itunes:summary>
+      <description>
+        <![CDATA[https://www.youtube.com/watch?v=9bifrGnTG98
+※本集節目由科絡達委託，泛科學企劃執行※
+
+從火星探路者號的遠端維修，到不同品牌的機器人協同工作，這集從夏農的資訊理論出發，帶你認識科絡達（CAROTA）如何把車規等級的 OTA 空中更新與遠端診斷經驗，延伸到 AI 機器人，整合跨品牌派工與管理。
+#科絡達 #AI機器人 #OTA空中更新 #機器人協作 #AI機器人管理平台
+
+// 延伸閱讀 //
+獨自搞定電腦與通訊的理論基礎，卻罕為人知的天才——夏農
+https://pansci.asia/archives/191130
+夏農誕辰│科學史上的今天：4/30
+https://pansci.asia/archives/140465
+
+// 參考資料 //
+https://www.nasa.gov/wp-content/uploads/2024/01/mars-communications-disruption-and-delay.pdf
+https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html
+https://www.collectspace.com/news/news-100215b-the-martian-mars-pathfinder.html
+https://en.wikipedia.org/wiki/Mars_Pathfinder
+https://en.wikipedia.org/wiki/Letter_frequency
+https://en.wikipedia.org/wiki/Morse_code
+https://en.wikipedia.org/wiki/Huffman_coding
+https://en.wikipedia.org/wiki/LZ77_and_LZ78
+https://dspace.mit.edu/handle/1721.1/11173
+https://people.math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf
+https://www.princeton.edu/~wbialek/rome/refs/shannon_51.pdf
+https://kimbochen.github.io/blog/2021/11/09/tesla-ai-day-vision.html
+https://blocksandfiles.com/2020/02/03/autonomous-vehicle-data-storage-is-a-game-of-guesses
+https://www.chromium.org/developers/design-documents/software-updates-courgette
+https://en.wikipedia.org/wiki/Shannon%E2%80%93Hartley_theorem
+https://arxiv.org/pdf/cs/0611112
+https://descanso.jpl.nasa.gov/DPSummary/Descanso4--Voyager_new.pdf
+https://www.qrcode.com/en/about/error_correction.html
+https://www.etsi.org/deliver/etsi_ts/138200_138299/138212/15.05.00_60/ts_138212v150500p.pdf
+https://arxiv.org/abs/2303.14614
+https://www.cs.unc.edu/~anderson/teach/comp790/papers/mars_pathfinder_long_version.html
+https://jacobfilipp.com/DrDobbs/articles/DDJ/1999/9911/9911a/9911a.htm
+https://rsync.samba.org/tech_report/
+https://uptane.org/learn-more/about
+https://en.wikipedia.org/wiki/Robot_as_a_service
+
+// 製作團隊 //
+主持：泛科知識 #鄭國威知識長
+企劃、腳本：謝富丞
+
+想和我們有更多互動嗎？加入會員 ► https://lihi1.com/BWeoe]]>
+      </description>
+      <content:encoded><![CDATA[<pre>https://www.youtube.com/watch?v=9bifrGnTG98
+※本集節目由科絡達委託，泛科學企劃執行※
+
+從火星探路者號的遠端維修，到不同品牌的機器人協同工作，這集從夏農的資訊理論出發，帶你認識科絡達（CAROTA）如何把車規等級的 OTA 空中更新與遠端診斷經驗，延伸到 AI 機器人，整合跨品牌派工與管理。
+#科絡達 #AI機器人 #OTA空中更新 #機器人協作 #AI機器人管理平台
+
+// 延伸閱讀 //
+獨自搞定電腦與通訊的理論基礎，卻罕為人知的天才——夏農
+https://pansci.asia/archives/191130
+夏農誕辰│科學史上的今天：4/30
+https://pansci.asia/archives/140465
+
+// 參考資料 //
+https://www.nasa.gov/wp-content/uploads/2024/01/mars-communications-disruption-and-delay.pdf
+https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html
+https://www.collectspace.com/news/news-100215b-the-martian-mars-pathfinder.html
+https://en.wikipedia.org/wiki/Mars_Pathfinder
+https://en.wikipedia.org/wiki/Letter_frequency
+https://en.wikipedia.org/wiki/Morse_code
+https://en.wikipedia.org/wiki/Huffman_coding
+https://en.wikipedia.org/wiki/LZ77_and_LZ78
+https://dspace.mit.edu/handle/1721.1/11173
+https://people.math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf
+https://www.princeton.edu/~wbialek/rome/refs/shannon_51.pdf
+https://kimbochen.github.io/blog/2021/11/09/tesla-ai-day-vision.html
+https://blocksandfiles.com/2020/02/03/autonomous-vehicle-data-storage-is-a-game-of-guesses
+https://www.chromium.org/developers/design-documents/software-updates-courgette
+https://en.wikipedia.org/wiki/Shannon%E2%80%93Hartley_theorem
+https://arxiv.org/pdf/cs/0611112
+https://descanso.jpl.nasa.gov/DPSummary/Descanso4--Voyager_new.pdf
+https://www.qrcode.com/en/about/error_correction.html
+https://www.etsi.org/deliver/etsi_ts/138200_138299/138212/15.05.00_60/ts_138212v150500p.pdf
+https://arxiv.org/abs/2303.14614
+https://www.cs.unc.edu/~anderson/teach/comp790/papers/mars_pathfinder_long_version.html
+https://jacobfilipp.com/DrDobbs/articles/DDJ/1999/9911/9911a/9911a.htm
+https://rsync.samba.org/tech_report/
+https://uptane.org/learn-more/about
+https://en.wikipedia.org/wiki/Robot_as_a_service
+
+// 製作團隊 //
+主持：泛科知識 #鄭國威知識長
+企劃、腳本：謝富丞
+
+想和我們有更多互動嗎？加入會員 ► https://lihi1.com/BWeoe</pre>]]></content:encoded>
+      <itunes:image href="https://i.ytimg.com/vi/9bifrGnTG98/hqdefault.jpg"/>
+      <enclosure url="https://democwise2016.github.io/action-UT-Podcast-Weekly-202408/PanScitw-www.youtube.com-f4aa3f8ca1/20261217-9bifrGnTG98.mp3" type="audio/mpeg" length="981" />
+      <itunes:duration>981</itunes:duration>
+      <guid isPermaLink="false">https://democwise2016.github.io/action-UT-Podcast-Weekly-202408/PanScitw-www.youtube.com-f4aa3f8ca1/20261217-9bifrGnTG98.mp3</guid>
+      <pubDate>2026-12-17T11:00:14.000Z</pubDate>
+    </item><item>
+      <title><![CDATA[12.15]舊鞋染色能逆轉？台灣讓它白回來]]></title>
+      <itunes:title><![CDATA[12.15]舊鞋染色能逆轉？台灣讓它白回來]]></itunes:title>
+      <itunes:author><![CDATA[PanSci 泛科學]]></itunes:author>
+      <itunes:summary>
+        <![CDATA[https://www.youtube.com/shorts/CLfo2VnJipY
+泛科學急徵夥伴，詳情請洽下方連結！
+https://www.104.com.tw/job/931vt?jobsource=index_s_cs
+-----
+【泛科學全新單元：科學的告白】
+📣泛科學新聞每週精選至多5則告白，泛科學阿伯將在節目中為你大聲朗讀！
+🎯 告白對象：什麼都可以！
+人、事、物、自然現象、薛丁格的貓、甚至是昨晚吃剩的排骨飯......只要你想告白，我們就幫你唸！
+✏️ 字數限制：50字以內
+🎫 參與資格：限定高級泛糰(含)以上會員
+👇 準備好發射你的告白信號了嗎？
+　🔗 填寫告白表單：https://forms.gle/bFAhdvFo4Fb34Jxb7
+　🔗 加入/升級會員：https://lihi1.com/BWeoe]]>
+      </itunes:summary>
+      <description>
+        <![CDATA[https://www.youtube.com/shorts/CLfo2VnJipY
+泛科學急徵夥伴，詳情請洽下方連結！
+https://www.104.com.tw/job/931vt?jobsource=index_s_cs
+-----
+【泛科學全新單元：科學的告白】
+📣泛科學新聞每週精選至多5則告白，泛科學阿伯將在節目中為你大聲朗讀！
+🎯 告白對象：什麼都可以！
+人、事、物、自然現象、薛丁格的貓、甚至是昨晚吃剩的排骨飯......只要你想告白，我們就幫你唸！
+✏️ 字數限制：50字以內
+🎫 參與資格：限定高級泛糰(含)以上會員
+👇 準備好發射你的告白信號了嗎？
+　🔗 填寫告白表單：https://forms.gle/bFAhdvFo4Fb34Jxb7
+　🔗 加入/升級會員：https://lihi1.com/BWeoe]]>
+      </description>
+      <content:encoded><![CDATA[<pre>https://www.youtube.com/shorts/CLfo2VnJipY
+泛科學急徵夥伴，詳情請洽下方連結！
+https://www.104.com.tw/job/931vt?jobsource=index_s_cs
+-----
+【泛科學全新單元：科學的告白】
+📣泛科學新聞每週精選至多5則告白，泛科學阿伯將在節目中為你大聲朗讀！
+🎯 告白對象：什麼都可以！
+人、事、物、自然現象、薛丁格的貓、甚至是昨晚吃剩的排骨飯......只要你想告白，我們就幫你唸！
+✏️ 字數限制：50字以內
+🎫 參與資格：限定高級泛糰(含)以上會員
+👇 準備好發射你的告白信號了嗎？
+　🔗 填寫告白表單：https://forms.gle/bFAhdvFo4Fb34Jxb7
+　🔗 加入/升級會員：https://lihi1.com/BWeoe</pre>]]></content:encoded>
+      <itunes:image href="https://i.ytimg.com/vi/CLfo2VnJipY/hqdefault.jpg"/>
+      <enclosure url="https://democwise2016.github.io/action-UT-Podcast-Weekly-202408/PanScitw-www.youtube.com-f4aa3f8ca1/20261215-CLfo2VnJipY.mp3" type="audio/mpeg" length="180" />
+      <itunes:duration>180</itunes:duration>
+      <guid isPermaLink="false">https://democwise2016.github.io/action-UT-Podcast-Weekly-202408/PanScitw-www.youtube.com-f4aa3f8ca1/20261215-CLfo2VnJipY.mp3</guid>
+      <pubDate>2026-12-15T10:00:43.000Z</pubDate>
+    </item><item>
+      <title><![CDATA[12.14]全球化現象！不只熱浪，各國GDP的同步性居然也會影響湖泊？【泛科學NEWS EP89】]]></title>
+      <itunes:title><![CDATA[12.14]全球化現象！不只熱浪，各國GDP的同步性居然也會影響湖泊？【泛科學NEWS EP89】]]></itunes:title>
+      <itunes:author><![CDATA[PanSci 泛科學]]></itunes:author>
+      <itunes:summary>
+        <![CDATA[https://www.youtube.com/watch?v=NDJ7rmBBj9Y
+關鍵綠唇貝脂肪酸PCSO-524 與 EAB-277含高效抗發炎「呋喃脂肪酸」的天然成分，在補充 4 至 6 週後，患肢負重與舒緩關節疼痛的效果，竟能直逼西藥消炎止痛藥（Carprofen），且完全沒有西藥造成的消化道與肝腎負擔風險！別再靠感覺買保健品，用客觀科學數據，選擇最有效的抗發炎產品！了解更多抗發炎脂肪酸：https://lihi3.me/bC3w1
+#抗發炎脂肪酸 #抗發炎 #關節炎 #消炎 #PCSO524 #EAB277 #狗關節炎
+
+-----
+《科技魅癮》第 24 期：災防韌性科技｜遠方精準預警 我方超前部署
+更多閱讀請見《科技魅癮》官網https://www.charmingscitech.nat.gov.tw
+
+擋不住的魅力，戒不了的讀癮，盡在 #科技魅癮
+
+-----
+泛科學急徵夥伴，詳情請洽下方連結！
+https://www.104.com.tw/job/931vt?jobsource=index_s_cs
+
+-----
+【泛科學全新單元：科學的告白】
+📣泛科學新聞每週精選至多5則告白，泛科學阿伯將在節目中為你大聲朗讀！
+🎯 告白對象：什麼都可以！
+人、事、物、自然現象、薛丁格的貓、甚至是昨晚吃剩的排骨飯......只要你想告白，我們就幫你唸！
+✏️ 字數限制：50字以內
+🎫 參與資格：限定高級泛糰(含)以上會員
+👇 準備好發射你的告白信號了嗎？
+　🔗 填寫告白表單：https://forms.gle/bFAhdvFo4Fb34Jxb7
+　🔗 加入/升級會員：https://lihi1.com/BWeoe
+
+-----
+你覺得泛科學新聞背景圖該換了嗎？我們也這麼覺得。歡迎將新的背景圖跟推薦理由寄到 contact@pansci.asia，標題請標註【泛科學NEWS背景投稿】，記得要確保圖片是你擁有版權，或是可以被授權使用的哦！
+我們會根據收到的建議，經過黑箱作業決定新的背景圖喔！
+
+-----
+購買《科學生》由此去💪https://shopee.tw/(%E4%BA%8C%E7%89%88)%E3%80%90%E7%A7%91%E5%AD%B8%E7%94%9F%E3%80%91%EF%BC%9A%E5%BB%BA%E6%A7%8B%E7%A7%91%E6%99%AE%E7%B4%A0%E9%A4%8A-%E5%9F%B9%E9%A4%8A%E9%96%B1%E8%AE%80%E5%AF%A6%E5%8A%9B-i.195496500.57409669807
+
+購買《AI衝擊效應：全球競逐下的技術革命》由此去💪https://shopee.tw/%E3%80%90AI%E8%A1%9D%E6%93%8A%E6%95%88%E6%87%89%E3%80%91%EF%BC%9A-%E5%85%A8%E7%90%83%E7%AB%B6%E9%80%90%E4%B8%8B%E7%9A%84%E6%8A%80%E8%A1%93%E9%9D%A9%E5%91%BD-i.195496500.47459726272
+
+-----
+// 本週新聞 //
+新聞一：玩 GTA 不搶劫，科學家淹了它！
+https://gc.copernicus.org/articles/9/537/2026/
+新聞二：狗狗關節痛，地板來評分
+https://www.frontiersin.org/articles/10.3389/fvets.2023.1033188/full
+新聞三：詭異！全球湖泊竟約好變色
+https://www.pnas.org/doi/10.1073/pnas.2611874123
+新聞四：早該滅絕的古人類多活了20萬年？
+https://www.nature.com/articles/s41586-026-11155-6
+新聞五：小紅星放太陽拳，竟比太陽燙？
+DOI: 10.3847/1538-3881/aecc32（論文刊出後連結生效）
+新聞六：首次！AI 不抄自然造出酵素
+https://www.science.org/doi/10.1126/science.aej3009
+
+// 製作團隊 //
+主持：泛科知識 #鄭國威知識長
+企劃：謝富丞
+剪輯：邱均螢]]>
+      </itunes:summary>
+      <description>
+        <![CDATA[https://www.youtube.com/watch?v=NDJ7rmBBj9Y
+關鍵綠唇貝脂肪酸PCSO-524 與 EAB-277含高效抗發炎「呋喃脂肪酸」的天然成分，在補充 4 至 6 週後，患肢負重與舒緩關節疼痛的效果，竟能直逼西藥消炎止痛藥（Carprofen），且完全沒有西藥造成的消化道與肝腎負擔風險！別再靠感覺買保健品，用客觀科學數據，選擇最有效的抗發炎產品！了解更多抗發炎脂肪酸：https://lihi3.me/bC3w1
+#抗發炎脂肪酸 #抗發炎 #關節炎 #消炎 #PCSO524 #EAB277 #狗關節炎
+
+-----
+《科技魅癮》第 24 期：災防韌性科技｜遠方精準預警 我方超前部署
+更多閱讀請見《科技魅癮》官網https://www.charmingscitech.nat.gov.tw
+
+擋不住的魅力，戒不了的讀癮，盡在 #科技魅癮
+
+-----
+泛科學急徵夥伴，詳情請洽下方連結！
+https://www.104.com.tw/job/931vt?jobsource=index_s_cs
+
+-----
+【泛科學全新單元：科學的告白】
+📣泛科學新聞每週精選至多5則告白，泛科學阿伯將在節目中為你大聲朗讀！
+🎯 告白對象：什麼都可以！
+人、事、物、自然現象、薛丁格的貓、甚至是昨晚吃剩的排骨飯......只要你想告白，我們就幫你唸！
+✏️ 字數限制：50字以內
+🎫 參與資格：限定高級泛糰(含)以上會員
+👇 準備好發射你的告白信號了嗎？
+　🔗 填寫告白表單：https://forms.gle/bFAhdvFo4Fb34Jxb7
+　🔗 加入/升級會員：https://lihi1.com/BWeoe
+
+-----
+你覺得泛科學新聞背景圖該換了嗎？我們也這麼覺得。歡迎將新的背景圖跟推薦理由寄到 contact@pansci.asia，標題請標註【泛科學NEWS背景投稿】，記得要確保圖片是你擁有版權，或是可以被授權使用的哦！
+我們會根據收到的建議，經過黑箱作業決定新的背景圖喔！
+
+-----
+購買《科學生》由此去💪https://shopee.tw/(%E4%BA%8C%E7%89%88)%E3%80%90%E7%A7%91%E5%AD%B8%E7%94%9F%E3%80%91%EF%BC%9A%E5%BB%BA%E6%A7%8B%E7%A7%91%E6%99%AE%E7%B4%A0%E9%A4%8A-%E5%9F%B9%E9%A4%8A%E9%96%B1%E8%AE%80%E5%AF%A6%E5%8A%9B-i.195496500.57409669807
+
+購買《AI衝擊效應：全球競逐下的技術革命》由此去💪https://shopee.tw/%E3%80%90AI%E8%A1%9D%E6%93%8A%E6%95%88%E6%87%89%E3%80%91%EF%BC%9A-%E5%85%A8%E7%90%83%E7%AB%B6%E9%80%90%E4%B8%8B%E7%9A%84%E6%8A%80%E8%A1%93%E9%9D%A9%E5%91%BD-i.195496500.47459726272
+
+-----
+// 本週新聞 //
+新聞一：玩 GTA 不搶劫，科學家淹了它！
+https://gc.copernicus.org/articles/9/537/2026/
+新聞二：狗狗關節痛，地板來評分
+https://www.frontiersin.org/articles/10.3389/fvets.2023.1033188/full
+新聞三：詭異！全球湖泊竟約好變色
+https://www.pnas.org/doi/10.1073/pnas.2611874123
+新聞四：早該滅絕的古人類多活了20萬年？
+https://www.nature.com/articles/s41586-026-11155-6
+新聞五：小紅星放太陽拳，竟比太陽燙？
+DOI: 10.3847/1538-3881/aecc32（論文刊出後連結生效）
+新聞六：首次！AI 不抄自然造出酵素
+https://www.science.org/doi/10.1126/science.aej3009
+
+// 製作團隊 //
+主持：泛科知識 #鄭國威知識長
+企劃：謝富丞
+剪輯：邱均螢]]>
+      </description>
+      <content:encoded><![CDATA[<pre>https://www.youtube.com/watch?v=NDJ7rmBBj9Y
+關鍵綠唇貝脂肪酸PCSO-524 與 EAB-277含高效抗發炎「呋喃脂肪酸」的天然成分，在補充 4 至 6 週後，患肢負重與舒緩關節疼痛的效果，竟能直逼西藥消炎止痛藥（Carprofen），且完全沒有西藥造成的消化道與肝腎負擔風險！別再靠感覺買保健品，用客觀科學數據，選擇最有效的抗發炎產品！了解更多抗發炎脂肪酸：https://lihi3.me/bC3w1
+#抗發炎脂肪酸 #抗發炎 #關節炎 #消炎 #PCSO524 #EAB277 #狗關節炎
+
+-----
+《科技魅癮》第 24 期：災防韌性科技｜遠方精準預警 我方超前部署
+更多閱讀請見《科技魅癮》官網https://www.charmingscitech.nat.gov.tw
+
+擋不住的魅力，戒不了的讀癮，盡在 #科技魅癮
+
+-----
+泛科學急徵夥伴，詳情請洽下方連結！
+https://www.104.com.tw/job/931vt?jobsource=index_s_cs
+
+-----
+【泛科學全新單元：科學的告白】
+📣泛科學新聞每週精選至多5則告白，泛科學阿伯將在節目中為你大聲朗讀！
+🎯 告白對象：什麼都可以！
+人、事、物、自然現象、薛丁格的貓、甚至是昨晚吃剩的排骨飯......只要你想告白，我們就幫你唸！
+✏️ 字數限制：50字以內
+🎫 參與資格：限定高級泛糰(含)以上會員
+👇 準備好發射你的告白信號了嗎？
+　🔗 填寫告白表單：https://forms.gle/bFAhdvFo4Fb34Jxb7
+　🔗 加入/升級會員：https://lihi1.com/BWeoe
+
+-----
+你覺得泛科學新聞背景圖該換了嗎？我們也這麼覺得。歡迎將新的背景圖跟推薦理由寄到 contact@pansci.asia，標題請標註【泛科學NEWS背景投稿】，記得要確保圖片是你擁有版權，或是可以被授權使用的哦！
+我們會根據收到的建議，經過黑箱作業決定新的背景圖喔！
+
+-----
+購買《科學生》由此去💪https://shopee.tw/(%E4%BA%8C%E7%89%88)%E3%80%90%E7%A7%91%E5%AD%B8%E7%94%9F%E3%80%91%EF%BC%9A%E5%BB%BA%E6%A7%8B%E7%A7%91%E6%99%AE%E7%B4%A0%E9%A4%8A-%E5%9F%B9%E9%A4%8A%E9%96%B1%E8%AE%80%E5%AF%A6%E5%8A%9B-i.195496500.57409669807
+
+購買《AI衝擊效應：全球競逐下的技術革命》由此去💪https://shopee.tw/%E3%80%90AI%E8%A1%9D%E6%93%8A%E6%95%88%E6%87%89%E3%80%91%EF%BC%9A-%E5%85%A8%E7%90%83%E7%AB%B6%E9%80%90%E4%B8%8B%E7%9A%84%E6%8A%80%E8%A1%93%E9%9D%A9%E5%91%BD-i.195496500.47459726272
+
+-----
+// 本週新聞 //
+新聞一：玩 GTA 不搶劫，科學家淹了它！
+https://gc.copernicus.org/articles/9/537/2026/
+新聞二：狗狗關節痛，地板來評分
+https://www.frontiersin.org/articles/10.3389/fvets.2023.1033188/full
+新聞三：詭異！全球湖泊竟約好變色
+https://www.pnas.org/doi/10.1073/pnas.2611874123
+新聞四：早該滅絕的古人類多活了20萬年？
+https://www.nature.com/articles/s41586-026-11155-6
+新聞五：小紅星放太陽拳，竟比太陽燙？
+DOI: 10.3847/1538-3881/aecc32（論文刊出後連結生效）
+新聞六：首次！AI 不抄自然造出酵素
+https://www.science.org/doi/10.1126/science.aej3009
+
+// 製作團隊 //
+主持：泛科知識 #鄭國威知識長
+企劃：謝富丞
+剪輯：邱均螢</pre>]]></content:encoded>
+      <itunes:image href="https://i.ytimg.com/vi/NDJ7rmBBj9Y/hqdefault.jpg"/>
+      <enclosure url="https://democwise2016.github.io/action-UT-Podcast-Weekly-202408/PanScitw-www.youtube.com-f4aa3f8ca1/20261214-NDJ7rmBBj9Y.mp3" type="audio/mpeg" length="1280" />
+      <itunes:duration>1280</itunes:duration>
+      <guid isPermaLink="false">https://democwise2016.github.io/action-UT-Podcast-Weekly-202408/PanScitw-www.youtube.com-f4aa3f8ca1/20261214-NDJ7rmBBj9Y.mp3</guid>
+      <pubDate>2026-12-14T11:00:22.000Z</pubDate>
+    </item><item>
+      <title><![CDATA[12.10]每天喝的水真的你放心嗎？ft. Amway]]></title>
+      <itunes:title><![CDATA[12.10]每天喝的水真的你放心嗎？ft. Amway]]></itunes:title>
+      <itunes:author><![CDATA[PanSci 泛科學]]></itunes:author>
+      <itunes:summary>
+        <![CDATA[https://www.youtube.com/watch?v=m8rR3o6Gn-0
+※本集節目由 Amway 委託，泛科學企劃執行※
+
+淨水器使用十年後，還能像第一次一樣濾得乾淨嗎？
+安麗益之源淨水器經過實驗室嚴謹的「可靠性測試」，將十年的使用情境濃縮，經52,000次開關循環、水壓一升一降來回10,000次，及不同溫濕度環境測試，驗證產品耐用性與可靠性。全機通過NSF認證，搭載e3極緻活性碳濾心及UV-C LED紫外線滅菌艙，有效滅除99.99%細菌與病毒，長久守護飲水安全。
+了解更多：https://shop.amway.com.tw/category/b1017?navigationType=brand
+#益之源淨水器Pro #全球銷售第一 #業界超長5年保固 #NSF全機認證
+
+// 延伸閱讀 //
+活性碳濾芯與 RO 逆滲透其實是閨密？淨水器原理大解密
+https://pansci.asia/archives/130360
+臺灣的水真的沒辦法生飲嗎？
+https://pansci.asia/archives/377733
+
+// 參考資料 //
+https://litfl.com/charles-bertrand/
+https://ojs.library.dal.ca/DMJ/article/view/3866/3535
+https://www.epa.gov/sites/default/files/2018-07/documents/_epaoig_20180719-18-p-0221.pdf
+https://pmc.ncbi.nlm.nih.gov/articles/PMC4985856/
+https://www.cdc.gov/lead-prevention/about/index.html
+https://pmc.ncbi.nlm.nih.gov/articles/PMC7402230/
+https://wqa.org/wp-content/uploads/2022/09/2016_GAC.pdf
+https://pmc.ncbi.nlm.nih.gov/articles/PMC12654551/
+https://wcponline.com/2008/06/21/coconut-shell-versus-bituminous-coal-activated-carbon/
+https://pmc.ncbi.nlm.nih.gov/articles/PMC6164429/
+https://www.jstage.jst.go.jp/article/jec/18/2/18_2_219/_article/-char/ja
+https://koreascience.or.kr/article/JAKO200622463506049.do
+https://www.nsf.org/about-nsf
+https://wcponline.com/2010/06/05/testing-manufacturers-claims-activated-carbon-systems/
+https://www.nsf.org/knowledge-library/certification-vs-compliance-what-is-the-difference
+https://www.epa.gov/system/files/documents/2022-10/ultraviolet-disinfection-guidance-manual-2006.pdf
+https://www.amwayespring.com.tw/nsf-test-report/
+https://www.amwayespring.com.tw/uv-c-led/
+https://www.nsf.org/knowledge-library/nsf-ansi-42-53-and-401-filtration-systems-standards
+https://info.nsf.org/Certified/DWTU/Listings.asp?CompanyName=Amway
+https://www.nsf.org/about-nsf/government-affairs/about-nsf-certification
+
+// 製作團隊 //
+主持：泛科知識 #鄭國威知識長
+企劃、腳本：謝富丞
+剪輯：李姮萱
+
+想和我們有更多互動嗎？加入會員 ► https://lihi1.com/BWeoe]]>
+      </itunes:summary>
+      <description>
+        <![CDATA[https://www.youtube.com/watch?v=m8rR3o6Gn-0
+※本集節目由 Amway 委託，泛科學企劃執行※
+
+淨水器使用十年後，還能像第一次一樣濾得乾淨嗎？
+安麗益之源淨水器經過實驗室嚴謹的「可靠性測試」，將十年的使用情境濃縮，經52,000次開關循環、水壓一升一降來回10,000次，及不同溫濕度環境測試，驗證產品耐用性與可靠性。全機通過NSF認證，搭載e3極緻活性碳濾心及UV-C LED紫外線滅菌艙，有效滅除99.99%細菌與病毒，長久守護飲水安全。
+了解更多：https://shop.amway.com.tw/category/b1017?navigationType=brand
+#益之源淨水器Pro #全球銷售第一 #業界超長5年保固 #NSF全機認證
+
+// 延伸閱讀 //
+活性碳濾芯與 RO 逆滲透其實是閨密？淨水器原理大解密
+https://pansci.asia/archives/130360
+臺灣的水真的沒辦法生飲嗎？
+https://pansci.asia/archives/377733
+
+// 參考資料 //
+https://litfl.com/charles-bertrand/
+https://ojs.library.dal.ca/DMJ/article/view/3866/3535
+https://www.epa.gov/sites/default/files/2018-07/documents/_epaoig_20180719-18-p-0221.pdf
+https://pmc.ncbi.nlm.nih.gov/articles/PMC4985856/
+https://www.cdc.gov/lead-prevention/about/index.html
+https://pmc.ncbi.nlm.nih.gov/articles/PMC7402230/
+https://wqa.org/wp-content/uploads/2022/09/2016_GAC.pdf
+https://pmc.ncbi.nlm.nih.gov/articles/PMC12654551/
+https://wcponline.com/2008/06/21/coconut-shell-versus-bituminous-coal-activated-carbon/
+https://pmc.ncbi.nlm.nih.gov/articles/PMC6164429/
+https://www.jstage.jst.go.jp/article/jec/18/2/18_2_219/_article/-char/ja
+https://koreascience.or.kr/article/JAKO200622463506049.do
+https://www.nsf.org/about-nsf
+https://wcponline.com/2010/06/05/testing-manufacturers-claims-activated-carbon-systems/
+https://www.nsf.org/knowledge-library/certification-vs-compliance-what-is-the-difference
+https://www.epa.gov/system/files/documents/2022-10/ultraviolet-disinfection-guidance-manual-2006.pdf
+https://www.amwayespring.com.tw/nsf-test-report/
+https://www.amwayespring.com.tw/uv-c-led/
+https://www.nsf.org/knowledge-library/nsf-ansi-42-53-and-401-filtration-systems-standards
+https://info.nsf.org/Certified/DWTU/Listings.asp?CompanyName=Amway
+https://www.nsf.org/about-nsf/government-affairs/about-nsf-certification
+
+// 製作團隊 //
+主持：泛科知識 #鄭國威知識長
+企劃、腳本：謝富丞
+剪輯：李姮萱
+
+想和我們有更多互動嗎？加入會員 ► https://lihi1.com/BWeoe]]>
+      </description>
+      <content:encoded><![CDATA[<pre>https://www.youtube.com/watch?v=m8rR3o6Gn-0
+※本集節目由 Amway 委託，泛科學企劃執行※
+
+淨水器使用十年後，還能像第一次一樣濾得乾淨嗎？
+安麗益之源淨水器經過實驗室嚴謹的「可靠性測試」，將十年的使用情境濃縮，經52,000次開關循環、水壓一升一降來回10,000次，及不同溫濕度環境測試，驗證產品耐用性與可靠性。全機通過NSF認證，搭載e3極緻活性碳濾心及UV-C LED紫外線滅菌艙，有效滅除99.99%細菌與病毒，長久守護飲水安全。
+了解更多：https://shop.amway.com.tw/category/b1017?navigationType=brand
+#益之源淨水器Pro #全球銷售第一 #業界超長5年保固 #NSF全機認證
+
+// 延伸閱讀 //
+活性碳濾芯與 RO 逆滲透其實是閨密？淨水器原理大解密
+https://pansci.asia/archives/130360
+臺灣的水真的沒辦法生飲嗎？
+https://pansci.asia/archives/377733
+
+// 參考資料 //
+https://litfl.com/charles-bertrand/
+https://ojs.library.dal.ca/DMJ/article/view/3866/3535
+https://www.epa.gov/sites/default/files/2018-07/documents/_epaoig_20180719-18-p-0221.pdf
+https://pmc.ncbi.nlm.nih.gov/articles/PMC4985856/
+https://www.cdc.gov/lead-prevention/about/index.html
+https://pmc.ncbi.nlm.nih.gov/articles/PMC7402230/
+https://wqa.org/wp-content/uploads/2022/09/2016_GAC.pdf
+https://pmc.ncbi.nlm.nih.gov/articles/PMC12654551/
+https://wcponline.com/2008/06/21/coconut-shell-versus-bituminous-coal-activated-carbon/
+https://pmc.ncbi.nlm.nih.gov/articles/PMC6164429/
+https://www.jstage.jst.go.jp/article/jec/18/2/18_2_219/_article/-char/ja
+https://koreascience.or.kr/article/JAKO200622463506049.do
+https://www.nsf.org/about-nsf
+https://wcponline.com/2010/06/05/testing-manufacturers-claims-activated-carbon-systems/
+https://www.nsf.org/knowledge-library/certification-vs-compliance-what-is-the-difference
+https://www.epa.gov/system/files/documents/2022-10/ultraviolet-disinfection-guidance-manual-2006.pdf
+https://www.amwayespring.com.tw/nsf-test-report/
+https://www.amwayespring.com.tw/uv-c-led/
+https://www.nsf.org/knowledge-library/nsf-ansi-42-53-and-401-filtration-systems-standards
+https://info.nsf.org/Certified/DWTU/Listings.asp?CompanyName=Amway
+https://www.nsf.org/about-nsf/government-affairs/about-nsf-certification
+
+// 製作團隊 //
+主持：泛科知識 #鄭國威知識長
+企劃、腳本：謝富丞
+剪輯：李姮萱
+
+想和我們有更多互動嗎？加入會員 ► https://lihi1.com/BWeoe</pre>]]></content:encoded>
+      <itunes:image href="https://i.ytimg.com/vi/m8rR3o6Gn-0/hqdefault.jpg"/>
+      <enclosure url="https://democwise2016.github.io/action-UT-Podcast-Weekly-202408/PanScitw-www.youtube.com-f4aa3f8ca1/20261210-m8rR3o6Gn-0.mp3" type="audio/mpeg" length="649" />
+      <itunes:duration>649</itunes:duration>
+      <guid isPermaLink="false">https://democwise2016.github.io/action-UT-Podcast-Weekly-202408/PanScitw-www.youtube.com-f4aa3f8ca1/20261210-m8rR3o6Gn-0.mp3</guid>
+      <pubDate>2026-12-10T11:00:14.000Z</pubDate>
+    </item></channel>
+</rss>
