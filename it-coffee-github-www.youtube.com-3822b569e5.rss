@@ -30,6 +30,61 @@
     </itunes:owner>
     <itunes:image href="https://yt3.googleusercontent.com/zLn0KVjTfFT-kUHf-jvIjtIPMjABiGlFJYNBMxrgUHpPU6CCyCDBffz2BYsDMgBYu54QQCKY=s1024-b50-c-k-c0x0040F99B-no-rj"/>
 <item>
+      <title><![CDATA[12.26]「Github一周热点143期」谷歌开源 3D 数字人模型、Anthropic 自己做了一门编程语言、用代码做动画的 Skill]]></title>
+      <itunes:title><![CDATA[12.26]「Github一周热点143期」谷歌开源 3D 数字人模型、Anthropic 自己做了一门编程语言、用代码做动画的 Skill]]></itunes:title>
+      <itunes:author><![CDATA[IT咖啡馆]]></itunes:author>
+      <itunes:summary>
+        <![CDATA[https://www.youtube.com/watch?v=sc-jtlUkm-8
+1、项目名称：GNM – 谷歌开源的 3D 数字人模型
+GitHub 链接：https://github.com/google/GNM
+2、项目名称：Rattle – Anthropic 的新编程语言
+GitHub 链接：https://github.com/anthropics/rattle
+3、项目名称：Cinetic – 让 AI 用代码做动画的 Skill
+GitHub 链接：https://github.com/Leonxlnx/cinetic
+4、项目名称：Anarlog – 可以离线使用的 AI 会议笔记
+GitHub 链接：https://github.com/fastrepl/anarlog
+5、项目名称：Argus – 现代化的 Windows 任务管理器
+GitHub 链接：https://github.com/Ray-lea/Argus
+
+143期分享内容：
+我用夸克网盘给你分享了「一周热点143期」，链接：https://pan.quark.cn/s/787d6d281088]]>
+      </itunes:summary>
+      <description>
+        <![CDATA[https://www.youtube.com/watch?v=sc-jtlUkm-8
+1、项目名称：GNM – 谷歌开源的 3D 数字人模型
+GitHub 链接：https://github.com/google/GNM
+2、项目名称：Rattle – Anthropic 的新编程语言
+GitHub 链接：https://github.com/anthropics/rattle
+3、项目名称：Cinetic – 让 AI 用代码做动画的 Skill
+GitHub 链接：https://github.com/Leonxlnx/cinetic
+4、项目名称：Anarlog – 可以离线使用的 AI 会议笔记
+GitHub 链接：https://github.com/fastrepl/anarlog
+5、项目名称：Argus – 现代化的 Windows 任务管理器
+GitHub 链接：https://github.com/Ray-lea/Argus
+
+143期分享内容：
+我用夸克网盘给你分享了「一周热点143期」，链接：https://pan.quark.cn/s/787d6d281088]]>
+      </description>
+      <content:encoded><![CDATA[<pre>https://www.youtube.com/watch?v=sc-jtlUkm-8
+1、项目名称：GNM – 谷歌开源的 3D 数字人模型
+GitHub 链接：https://github.com/google/GNM
+2、项目名称：Rattle – Anthropic 的新编程语言
+GitHub 链接：https://github.com/anthropics/rattle
+3、项目名称：Cinetic – 让 AI 用代码做动画的 Skill
+GitHub 链接：https://github.com/Leonxlnx/cinetic
+4、项目名称：Anarlog – 可以离线使用的 AI 会议笔记
+GitHub 链接：https://github.com/fastrepl/anarlog
+5、项目名称：Argus – 现代化的 Windows 任务管理器
+GitHub 链接：https://github.com/Ray-lea/Argus
+
+143期分享内容：
+我用夸克网盘给你分享了「一周热点143期」，链接：https://pan.quark.cn/s/787d6d281088</pre>]]></content:encoded>
+      <itunes:image href="https://i.ytimg.com/vi/sc-jtlUkm-8/hqdefault.jpg"/>
+      <enclosure url="https://democwise2016.github.io/action-UT-Podcast-Weekly-202408/it-coffee-github-www.youtube.com-3822b569e5/20261226-sc-jtlUkm-8.mp3" type="audio/mpeg" length="488" />
+      <itunes:duration>488</itunes:duration>
+      <guid isPermaLink="false">https://democwise2016.github.io/action-UT-Podcast-Weekly-202408/it-coffee-github-www.youtube.com-3822b569e5/20261226-sc-jtlUkm-8.mp3</guid>
+      <pubDate>2026-12-26T01:00:07.000Z</pubDate>
+    </item><item>
       <title><![CDATA[12.19]「Github一周热点142期」开源版 Skydive、让 AI 少写代码的 Skill、用 Rust 重写的《我的世界》]]></title>
       <itunes:title><![CDATA[12.19]「Github一周热点142期」开源版 Skydive、让 AI 少写代码的 Skill、用 Rust 重写的《我的世界》]]></itunes:title>
       <itunes:author><![CDATA[IT咖啡馆]]></itunes:author>
@@ -491,60 +546,5 @@ GitHub 链接：https://github.com/DuarteSantos8/openGym
       <itunes:duration>484</itunes:duration>
       <guid isPermaLink="false">https://democwise2016.github.io/action-UT-Podcast-Weekly-202408/it-coffee-github-www.youtube.com-3822b569e5/20261011-K_2Lu41SEuw.mp3</guid>
       <pubDate>2026-10-11T03:42:17.000Z</pubDate>
-    </item><item>
-      <title><![CDATA[10.5]「Github一周热点133期」给Agent开家公司、让Agent剪视频、开源workbuddy、数据库链接器，还有免费的股票看板,]]></title>
-      <itunes:title><![CDATA[10.5]「Github一周热点133期」给Agent开家公司、让Agent剪视频、开源workbuddy、数据库链接器，还有免费的股票看板,]]></itunes:title>
-      <itunes:author><![CDATA[IT咖啡馆]]></itunes:author>
-      <itunes:summary>
-        <![CDATA[https://www.youtube.com/watch?v=gv9IGo9qqZM
-1、项目名称：Paperclip - 管理 AI Agent 团队的开源工作台
-GitHub 链接：https://github.com/paperclipai/paperclip
-2、项目名称：video-use - 剪视频的开源 Skill
-GitHub 链接：https://github.com/browser-use/video-use
-3、项目名称：Octop - 开源版 WorkBuddy
-GitHub 链接：https://github.com/TencentCloud/Octop
-4、项目名称：OpenStock - 开源免费的股票看板
-GitHub 链接：https://github.com/Open-Dev-Society/OpenStock
-5、项目名称：DBX - 支持多种数据库的轻量开源客户端
-GitHub 链接：https://github.com/t8y2/dbx
-
-133期分享内容：
-我用夸克网盘给你分享了「一周热点133期」，链接：https://pan.quark.cn/s/c444b9ad9b8e]]>
-      </itunes:summary>
-      <description>
-        <![CDATA[https://www.youtube.com/watch?v=gv9IGo9qqZM
-1、项目名称：Paperclip - 管理 AI Agent 团队的开源工作台
-GitHub 链接：https://github.com/paperclipai/paperclip
-2、项目名称：video-use - 剪视频的开源 Skill
-GitHub 链接：https://github.com/browser-use/video-use
-3、项目名称：Octop - 开源版 WorkBuddy
-GitHub 链接：https://github.com/TencentCloud/Octop
-4、项目名称：OpenStock - 开源免费的股票看板
-GitHub 链接：https://github.com/Open-Dev-Society/OpenStock
-5、项目名称：DBX - 支持多种数据库的轻量开源客户端
-GitHub 链接：https://github.com/t8y2/dbx
-
-133期分享内容：
-我用夸克网盘给你分享了「一周热点133期」，链接：https://pan.quark.cn/s/c444b9ad9b8e]]>
-      </description>
-      <content:encoded><![CDATA[<pre>https://www.youtube.com/watch?v=gv9IGo9qqZM
-1、项目名称：Paperclip - 管理 AI Agent 团队的开源工作台
-GitHub 链接：https://github.com/paperclipai/paperclip
-2、项目名称：video-use - 剪视频的开源 Skill
-GitHub 链接：https://github.com/browser-use/video-use
-3、项目名称：Octop - 开源版 WorkBuddy
-GitHub 链接：https://github.com/TencentCloud/Octop
-4、项目名称：OpenStock - 开源免费的股票看板
-GitHub 链接：https://github.com/Open-Dev-Society/OpenStock
-5、项目名称：DBX - 支持多种数据库的轻量开源客户端
-GitHub 链接：https://github.com/t8y2/dbx
-
-133期分享内容：
-我用夸克网盘给你分享了「一周热点133期」，链接：https://pan.quark.cn/s/c444b9ad9b8e</pre>]]></content:encoded>
-      <itunes:image href="https://i.ytimg.com/vi/gv9IGo9qqZM/hqdefault.jpg"/>
-      <enclosure url="https://democwise2016.github.io/action-UT-Podcast-Weekly-202408/it-coffee-github-www.youtube.com-3822b569e5/20261005-gv9IGo9qqZM.mp3" type="audio/mpeg" length="455" />
-      <itunes:duration>455</itunes:duration>
-      <guid isPermaLink="false">https://democwise2016.github.io/action-UT-Podcast-Weekly-202408/it-coffee-github-www.youtube.com-3822b569e5/20261005-gv9IGo9qqZM.mp3</guid>
-      <pubDate>2026-10-05T12:08:37.000Z</pubDate>
     </item></channel>
 </rss>
